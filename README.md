@@ -66,10 +66,14 @@ As estimativas informadas na atividade foram de **2.000 ms para o sensor** e **5
 
 ## Apresentação em vídeo
 
-**Vídeo demonstrativo no YouTube:** [INSERIR LINK APÓS PUBLICAR]
+## Vídeo de Demonstração
+
+Assista à apresentação do projeto IoT, incluindo o funcionamento do ESP32, sensor DHT22, ventilador virtual e comunicação MQTT.
+
+[Assistir ao vídeo no YouTube](https://youtu.be/8I2LJC1NIf8)
 
 A demonstração deve mostrar Wokwi + MQTT Explorer, leitura do sensor, acionamento automático, envio do comando MQTT e a resposta do LED em tempo real. O vídeo deve atender às orientações da disciplina.
 
 ## Link do projeto no Wokwi
 
-[INSERIR LINK DE COMPARTILHAMENTO DO PROJETO WOKWI]
+https://wokwi.com/projects/481416710543734785
